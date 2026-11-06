@@ -18,6 +18,9 @@
   <a href="https://github.com/seo-gali/qa-viewer"><img src="./assets/current-04.png" alt="QA Viewer" width="48%" /></a>
   <br />
   <a href="https://github.com/seo-gali/marketing-ai-agent"><img src="./assets/current-05.png" alt="Marketing AI Agent" width="48%" /></a>
+  <a href="https://github.com/seo-gali/sql-plan-visualizer"><img src="./assets/current-06.png" alt="SQL Plan Visualizer" width="48%" /></a>
+  <br />
+  <a href="https://github.com/seo-gali/codex-poke-office"><img src="./assets/current-07.png" alt="Codex Poké Office" width="48%" /></a>
 </p>
 
 ## Featured Projects

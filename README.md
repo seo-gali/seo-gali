@@ -22,7 +22,6 @@ AI를 활용한 개발 과정에서 반복적으로 발생하는 문제를 해�
   <a href="https://github.com/seo-gali/marketing-ai-agent"><img src="./assets/current-05.png" alt="Marketing AI Agent" width="48%" /></a>
   <a href="https://github.com/seo-gali/sql-plan-visualizer"><img src="./assets/current-06.png" alt="SQL Plan Visualizer" width="48%" /></a>
   <br />
-  <a href="https://github.com/seo-gali/codex-poke-office"><img src="./assets/current-07.png" alt="Codex Poké Office" width="48%" /></a>
 </p>
 
 ## Featured Projects
@@ -38,7 +37,6 @@ AI를 활용한 개발 과정에서 반복적으로 발생하는 문제를 해�
   <a href="https://galijung.notion.site/MCP-AI-Agent-LAB-3c7dbfd1e0fb8043ab43f291758989eb"><img src="./assets/featured-04.png" alt="MCP &amp; AI Agent LAB" width="48%" /></a>
   <a href="https://galijung.notion.site/Spring-AI-RAG-Lab-3b7dbfd1e0fb80e99b99ff023c17bc3d"><img src="./assets/featured-05.png" alt="Spring AI RAG Lab" width="48%" /></a>
   <br />
-  <a href="https://galijung.notion.site/MediaFrameDetector-33cdbfd1e0fb81bc849cde608a401330"><img src="./assets/featured-13.png" alt="MediaFrameDetector" width="48%" /></a>
 </p>
 
 ### Backend · 부하 검증
@@ -50,7 +48,6 @@ AI를 활용한 개발 과정에서 반복적으로 발생하는 문제를 해�
   <a href="https://galijung.notion.site/358dbfd1e0fb80aab606f809f831feb9"><img src="./assets/featured-10.png" alt="k6 Realtime Metrics Pipeline" width="48%" /></a>
   <a href="https://galijung.notion.site/Circuit-Breaker-33cdbfd1e0fb817492dff0809c5b33c2"><img src="./assets/featured-11.png" alt="Circuit Breaker Tester" width="48%" /></a>
   <br />
-  <a href="https://galijung.notion.site/33cdbfd1e0fb81ba91e9c728601b2d06"><img src="./assets/featured-14.png" alt="기상 데이터 수집·저장 시스템" width="48%" /></a>
 </p>
 
 ### Infra · 관측

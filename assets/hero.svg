@@ -1,21 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380">
-  <title>SEO GALI — Backend · DevOps · AI &amp; Agent</title>
-  <desc>seo-gali — 시스템 설계 · 구현 · 검증 중심의 개발 기록</desc>
-  <rect x="1" y="1" width="1198" height="378" rx="20" fill="#F5F0E4"/>
-  <path d="M902 2H1179Q1198 2 1198 21V359Q1198 378 1179 378H902Z" fill="#DCE3D2"/>
-  <rect x="1" y="1" width="1198" height="378" rx="20" fill="none" stroke="#BAC7B9" stroke-width="2"/>
-  <path d="M902 20V360" stroke="#9FB1A4" stroke-width="2" stroke-dasharray="6 8"/>
-  <g font-family="Segoe UI,Malgun Gothic,Arial,sans-serif">
-    <text x="48" y="54" font-size="24" font-weight="600" fill="#176F68">PORTFOLIO  /  BACKEND ENGINEERING</text>
-    <text x="44" y="180" font-size="106" font-weight="700" fill="#123C43">SEO GALI</text>
-    <text x="48" y="260" font-size="44" font-weight="600" fill="#123C43">Backend · DevOps · AI &amp; Agent</text>
-    <text x="48" y="321" font-size="34" fill="#3E5E60">시스템 설계 · 구현 · 검증 중심의 개발 기록</text>
-    <text x="938" y="60" font-size="22" font-weight="700" fill="#176F68">PROFILE PASS</text>
-    <text x="938" y="125" font-size="20" fill="#355953">SECTIONS</text>
-    <text x="938" y="177" font-size="27" font-weight="700" fill="#123C43">CURRENT</text>
-    <text x="938" y="224" font-size="27" font-weight="700" fill="#123C43">FEATURED</text>
-    <text x="938" y="272" font-size="23" fill="#355953">ARCHIVE · STACK</text>
-    <text x="938" y="336" font-size="24" font-weight="600" fill="#176F68">seo-gali</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+  <title>SEOHJ: Forward Deployed Engineer</title>
+  <desc>기술을 이해하고, 문제를 해결하며, 제품을 만드는 개발자</desc>
+  <g font-family="Pretendard Variable,Pretendard,Malgun Gothic,sans-serif">
+    <rect x="1" y="1" width="1198" height="358" rx="20" fill="#F5F0E4"/>
+    <path d="M842 2H1179Q1198 2 1198 21V339Q1198 358 1179 358H842Z" fill="#DCE3D2"/>
+    <rect x="1" y="1" width="1198" height="358" rx="20" fill="none" stroke="#BAC7B9" stroke-width="2"/>
+    <path d="M842 20V340" stroke="#9FB1A4" stroke-width="2" stroke-dasharray="6 8"/>
+    <text x="48" y="62" font-size="24" font-weight="700" fill="#176F68" data-maxw="760">FORWARD DEPLOYED ENGINEER</text>
+    <text x="44" y="182" font-size="110" font-weight="800" fill="#123C43" data-maxw="760">SEOHJ</text>
+    <text x="48" y="262" font-size="34" font-weight="600" fill="#123C43" data-maxw="760">기술을 이해하고, 문제를 해결하며, 제품을 만드는 개발자</text>
+    <path d="M48 310H148" stroke="#C98558" stroke-width="5" stroke-linecap="round"/>
+    <text x="878" y="62" font-size="22" font-weight="700" fill="#176F68" data-maxw="280">FOCUS</text>
+    <text x="878" y="140" font-size="23" font-weight="650" fill="#123C43" data-maxw="284">Backend Engineering</text>
+    <path d="M878 170H1162" stroke="#B9C8B8" stroke-width="1.5"/>
+    <text x="878" y="214" font-size="23" font-weight="650" fill="#123C43" data-maxw="284">AI-assisted Development</text>
+    <path d="M878 244H1162" stroke="#B9C8B8" stroke-width="1.5"/>
+    <text x="878" y="288" font-size="23" font-weight="650" fill="#123C43" data-maxw="284">Product Engineering</text>
   </g>
-  <path d="M48 355H148" stroke="#C98558" stroke-width="5" stroke-linecap="round"/>
 </svg>

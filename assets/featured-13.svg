@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="752" height="272" viewBox="0 0 752 272">
+  <title>MediaFrameDetector</title>
+  <desc>프레임 기반 언론 왜곡 탐지 도구. Node.js · MongoDB · OpenAI API. Notion</desc>
+  <g font-family="Pretendard Variable,Pretendard,Malgun Gothic,sans-serif">
+    <g transform="translate(16 16)">
+    <rect x="1" y="1" width="718" height="238" rx="16" fill="#F5F0E4"/>
+    <path d="M560 2H703Q718 2 718 17V223Q718 238 703 238H560Z" fill="#DCE3D2"/>
+    <rect x="1" y="1" width="718" height="238" rx="16" fill="none" stroke="#BAC7B9" stroke-width="2"/>
+    <path d="M560 14V226" stroke="#9FB1A4" stroke-width="2" stroke-dasharray="5 7"/>
+    <text x="34" y="78" font-size="40" font-weight="700" fill="#123C43" data-maxw="496">MediaFrameDetector</text>
+    <text x="34" y="124" font-size="26" fill="#3E5E60" data-maxw="496">프레임 기반 언론 왜곡 탐지 도구</text>
+    <path d="M34 158H526" stroke="#D3D9CB" stroke-width="2"/>
+    <text x="34" y="204" font-size="23" font-weight="600" fill="#355953" data-maxw="496">Node.js · MongoDB · OpenAI API</text>
+    <text x="586" y="204" font-size="26" font-weight="700" fill="#123C43" data-maxw="86">Notion</text>
+    <path d="M676 200L692 184M680 184H692V198" fill="none" stroke="#176F68" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>

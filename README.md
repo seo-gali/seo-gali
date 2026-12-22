@@ -23,6 +23,9 @@
   <br />
   <a href="https://github.com/seo-gali/marketing-ai-agent"><img src="./assets/current-05.png" alt="Marketing AI Agent" width="48%" /></a>
   <a href="https://github.com/seo-gali/sql-plan-visualizer"><img src="./assets/current-06.png" alt="SQL Plan Visualizer" width="48%" /></a>
+  <br />
+  <a href="https://github.com/seo-gali/Feedback-Hub"><img src="./assets/current-07.png" alt="Feedback Hub" width="48%" /></a>
+  <a href="https://github.com/seo-gali/llm-prompt-optimizer"><img src="./assets/current-08.png" alt="LLM Prompt Optimizer" width="48%" /></a>
 </p>
 
 ## Featured Projects
@@ -57,13 +60,6 @@
   <br />
   <a href="https://galijung.notion.site/Mini-PC-Self-Hosted-DevOps-36adbfd1e0fb8012b671c27e6b45ae5b"><img src="./assets/featured-09.png" alt="Mini PC Self-Hosted DevOps" width="48%" /></a>
   <a href="https://galijung.notion.site/Server-Monitor-33cdbfd1e0fb81f89b32e8cdf73f59e5"><img src="./assets/featured-12.png" alt="Server Monitor" width="48%" /></a>
-</p>
-
-### 웹 · 데스크톱 앱
-
-<p align="center">
-  <a href="https://galijung.notion.site/33cdbfd1e0fb8123952fec34a09e13dc"><img src="./assets/featured-15.png" alt="세한필름" width="48%" /></a>
-  <a href="https://galijung.notion.site/33cdbfd1e0fb81dfba0ff22bbc9c7c25"><img src="./assets/featured-16.png" alt="유튜브 동영상 다운로드앱" width="48%" /></a>
 </p>
 
 ## Portfolio Archive

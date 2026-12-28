@@ -66,6 +66,9 @@
 
 연도별 업무·교육 프로젝트의 PDF 기록입니다.
 
+<details>
+<summary>연도별 PDF 보기</summary>
+
 | Year | Portfolio | 내용 |
 | :-- | :-- | :-- |
 | **2026** | [백엔드·DevOps·관측 가능성 종합 포트폴리오](https://github.com/seo-gali/playground/blob/main/%5B2026%5D%20Backend%20DevOps%20Observability_Portfolio.pdf) | Server Monitor · Circuit Breaker Tester 등 4개 프로젝트 |
@@ -75,9 +78,14 @@
 | **2021** | [개발과 콘텐츠 제작 병행](https://github.com/seo-gali/playground/blob/main/%5B2021%5D%20%EB%A9%94%EA%B0%80%EC%8A%A4%ED%84%B0%EB%94%94_%EB%A9%80%ED%8B%B0%EB%AF%B8%EB%94%94%EC%96%B4%20%EC%9C%B5%ED%95%A9%20%ED%92%80%EC%8A%A4%ED%83%9D%20%EA%B0%9C%EB%B0%9C.pdf) | 멀티미디어콘텐츠과 졸업 작품 · 메가스터디 IT 교육 |
 | **2017** | [데이터베이스 모델링 중심](https://github.com/seo-gali/playground/blob/main/%5B2017%5D%20%EC%8C%8D%EC%9A%A9%EA%B5%90%EC%9C%A1%EC%84%BC%ED%84%B0_%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EB%AA%A8%EB%8D%B8%EB%A7%81%20%EB%B0%8F%20%EC%84%A4%EA%B3%84%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8.pdf) | 쌍용교육센터 데이터베이스 모델링 팀 프로젝트 |
 
+</details>
+
 ## Tech Stack & Tools
 
 실무와 개인 프로젝트에서 사용한 기술 및 도구입니다. 테스트 프레임워크는 테스트 실행과 결과 검증 경험을 포함합니다.
+
+<details>
+<summary>사용 기술 보기</summary>
 
 <table>
   <tr><td><b>Backend</b></td><td><img src="https://img.shields.io/badge/Java-007396?style=flat-square&amp;logo=openjdk&amp;logoColor=white" alt="Java" /> <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&amp;logo=kotlin&amp;logoColor=white" alt="Kotlin" /> <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&amp;logo=springboot&amp;logoColor=white" alt="Spring Boot" /> <img src="https://img.shields.io/badge/JPA-59666C?style=flat-square" alt="JPA" /> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js" /> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&amp;logo=express&amp;logoColor=white" alt="Express" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&amp;logo=sqlalchemy&amp;logoColor=white" alt="SQLAlchemy" /> <img src="https://img.shields.io/badge/REST%20API-455A64?style=flat-square" alt="REST API" /> <img src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&amp;logo=graphql&amp;logoColor=white" alt="GraphQL" /> <img src="https://img.shields.io/badge/Apollo-311C87?style=flat-square&amp;logo=apollographql&amp;logoColor=white" alt="Apollo" /> <img src="https://img.shields.io/badge/WebSocket-010101?style=flat-square&amp;logo=socketdotio&amp;logoColor=white" alt="WebSocket" /> <img src="https://img.shields.io/badge/Modbus%20TCP-455A64?style=flat-square" alt="Modbus TCP" /> <img src="https://img.shields.io/badge/Resilience4j-2E7D32?style=flat-square" alt="Resilience4j" /></td></tr>
@@ -90,14 +98,21 @@
   <tr><td><b>SEO &amp; Design</b></td><td><img src="https://img.shields.io/badge/Google%20Search%20Console-458CF5?style=flat-square&amp;logo=google&amp;logoColor=white" alt="Google Search Console" /> <img src="https://img.shields.io/badge/Naver%20Search%20Advisor-03C75A?style=flat-square&amp;logo=naver&amp;logoColor=white" alt="Naver Search Advisor" /> <img src="https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square" alt="Photoshop" /> <img src="https://img.shields.io/badge/Illustrator-FF9A00?style=flat-square" alt="Illustrator" /> <img src="https://img.shields.io/badge/Premiere%20Pro-9999FF?style=flat-square" alt="Premiere Pro" /> <img src="https://img.shields.io/badge/After%20Effects-A100FF?style=flat-square" alt="After Effects" /></td></tr>
 </table>
 
+</details>
+
 ## Learning & Experiments
 
 교육 과정과 개인 프로젝트에서 학습하거나 실험한 기술입니다.
+
+<details>
+<summary>학습 기술 보기</summary>
 
 <table>
   <tr><td><b>AI &amp; Agent Labs</b></td><td><img src="https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square&amp;logo=openai&amp;logoColor=white" alt="OpenAI API" /> <img src="https://img.shields.io/badge/MCP-000000?style=flat-square" alt="MCP" /> <img src="https://img.shields.io/badge/FastMCP-009688?style=flat-square&amp;logo=python&amp;logoColor=white" alt="FastMCP" /> <img src="https://img.shields.io/badge/Spring%20AI-6DB33F?style=flat-square&amp;logo=spring&amp;logoColor=white" alt="Spring AI" /> <img src="https://img.shields.io/badge/RAG-111111?style=flat-square" alt="RAG" /></td></tr>
   <tr><td><b>Infrastructure &amp; Data Labs</b></td><td><img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&amp;logo=kubernetes&amp;logoColor=white" alt="Kubernetes" /> <img src="https://img.shields.io/badge/Ansible-EE0000?style=flat-square&amp;logo=ansible&amp;logoColor=white" alt="Ansible" /> <img src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&amp;logo=terraform&amp;logoColor=white" alt="Terraform" /> <img src="https://img.shields.io/badge/Vault-FFEC6E?style=flat-square&amp;logo=vault&amp;logoColor=black" alt="Vault" /> <img src="https://img.shields.io/badge/VirtualBox-183A61?style=flat-square&amp;logo=virtualbox&amp;logoColor=white" alt="VirtualBox" /> <img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&amp;logo=apachekafka&amp;logoColor=white" alt="Apache Kafka" /></td></tr>
 </table>
+
+</details>
 
 ## SNS
 

@@ -19,13 +19,12 @@
   <a href="https://github.com/seo-gali/what-the-port-win"><img src="./assets/current-02.png" alt="What the Port" width="48%" /></a>
   <br />
   <a href="https://github.com/seo-gali/boiler-ops-agent"><img src="./assets/current-03.png" alt="BoilerOps Agent" width="48%" /></a>
-  <a href="https://github.com/seo-gali/qa-viewer"><img src="./assets/current-04.png" alt="QA Viewer" width="48%" /></a>
+  <a href="https://github.com/seo-gali/marketing-ai-agent"><img src="./assets/current-04.png" alt="Marketing AI Agent" width="48%" /></a>
   <br />
-  <a href="https://github.com/seo-gali/marketing-ai-agent"><img src="./assets/current-05.png" alt="Marketing AI Agent" width="48%" /></a>
-  <a href="https://github.com/seo-gali/sql-plan-visualizer"><img src="./assets/current-06.png" alt="SQL Plan Visualizer" width="48%" /></a>
+  <a href="https://github.com/seo-gali/sql-plan-visualizer"><img src="./assets/current-05.png" alt="SQL Plan Visualizer" width="48%" /></a>
+  <a href="https://github.com/seo-gali/Feedback-Hub"><img src="./assets/current-06.png" alt="Feedback Hub" width="48%" /></a>
   <br />
-  <a href="https://github.com/seo-gali/Feedback-Hub"><img src="./assets/current-07.png" alt="Feedback Hub" width="48%" /></a>
-  <a href="https://github.com/seo-gali/llm-prompt-optimizer"><img src="./assets/current-08.png" alt="LLM Prompt Optimizer" width="48%" /></a>
+  <a href="https://github.com/seo-gali/llm-prompt-optimizer"><img src="./assets/current-07.png" alt="LLM Prompt Optimizer" width="48%" /></a>
 </p>
 
 ## Featured Projects
